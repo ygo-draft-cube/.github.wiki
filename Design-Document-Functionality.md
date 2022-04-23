@@ -1,3 +1,5 @@
+[Back to Design Document](https://github.com/ygo-draft-cube/.github/wiki/Design-Document)
+
 ## Generic Draft Room Statuses
 _Functionality associated with the status of draft room, regardless of user level._
 
