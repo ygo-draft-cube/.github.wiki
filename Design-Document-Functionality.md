@@ -1,5 +1,5 @@
-### Generic Draft Room Statuses
-Functionality associated with the status of draft room, regardless of user level.
+## Generic Draft Room Statuses
+_Functionality associated with the status of draft room, regardless of user level._
 
 1. Draft rooms should be **live** and in a **setup state** from the moment the room host enters the room, until the moment they start the draft. If the room owner no longer wishes to run that draft, they can cancel the draft and the room is disbanded.
 
@@ -10,10 +10,10 @@ Functionality associated with the status of draft room, regardless of user level
 1. For all above the states, there are is a time limit of how long the room can exist in that state before it is automatically disbanded. For example, the moment a room enter a drafting state, it will remain a maximum of 24 hours in that state. If after 24 hours, it has not progressed to the next state, and the host has not disbanded it, then it will be automatically be no longer considered live and will be disbanded.
 
 
-### Warning Indicators
-Functionality associated with Deck building, regardless of player level
+## Warning Indicators
+_Functionality associated with Deck building, regardless of player level_
 
-#### Speed Duels
+### Speed Duels
 1. Main Decks containing between 20 and 30 cards should have an indicator that this is a legal Speed Duel deck.
 1. Main Decks containing less than 20 cards should have a warning indicator that there are too few cards in the main deck.
 1. Main Decks containing more than 30 cards should have a warning indicator that there are too many cards in the main deck.
@@ -22,7 +22,7 @@ Functionality associated with Deck building, regardless of player level
 1. Extra Decks containing more then 6 cards should have a warning indicator that there are too many cards in the extra deck.
 1. Side Decks containing more then 6 cards should have a warning indicator that there are too many cards in the side deck.
 
-#### Advanced Format
+### Advanced Format
 1. Main Decks containing between 40 and 60 cards should have an indicator that this is a legal Advanced Format deck.
 1. Main Decks containing less than 40 cards should have a warning indicator that there are too few cards in the main deck.
 1. Main Decks containing more than 60 cards should have a warning indicator that there are too many cards in the main deck.
@@ -30,7 +30,7 @@ Functionality associated with Deck building, regardless of player level
 1. Side Decks containing more then 15 cards should have a warning indicator that there are too many cards in the side deck.
 
 
-### All Users
+## All Users
 _Functionality available to all users of the site; no registration required_
 
 1. Users should be able to see the cubes publicly published on the site; search and filter cubes based on certain criteria; learn more information about a cube; and start a draft room for that cube.
@@ -49,7 +49,7 @@ _Functionality available to all users of the site; no registration required_
 
 1. Users can not be part of more than 1 draft room at a time. If they are the host of a room and try to host or join another room, they will be prompted to disband the first room. If they are simply a player in a room, they will be prompted to leave the first room.
 
-### Registered Users
+## Registered Users
 _Functionality available to registered users; registration is free_
 
 1. Users should be able to create a cube and add any TCG/OCG card to the cube. This cube will initially be marked as incomplete until the user is ready to publish it, at which point it's available publicly for anyone to draft using it. Cube may be modified by the original owner at any time. (Registered Users)
@@ -58,7 +58,7 @@ _Functionality available to registered users; registration is free_
 
 1. Users should be able to fork a cube, copying the card contents of it to their new cube, but not the name/description/image/etc. A forked cube should have a public indicator pointing to the cube it was forked from. (Registered Users)
 
-### Supporters
+## Supporters
 _Functionality available to registered users that have linked an active Patreon subscription_
 
 1. Users should have a drafted results page with all cards they have they drafted in the past. This includes any drafts the user was part of prior to becoming a Supporter. Users will no longer see this if they are no longer a Supporter.
