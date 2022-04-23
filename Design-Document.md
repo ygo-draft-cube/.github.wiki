@@ -1,7 +1,10 @@
 ## Goal
 
+Create an application where a group of players can do cube draft and sealed draft with each, make a deck out of the drafted cards, and export it to play on an online Simulator.
 
-## Roadmap
+## Functionality
+
+
 
 
 ## API Doc
