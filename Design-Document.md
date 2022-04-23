@@ -4,8 +4,8 @@ Create an application where a group of players can do cube draft and sealed draf
 
 ## Functionality
 
-(See Design Document Functionality)[https://github.com/ygo-draft-cube/.github/wiki/Design-Document-Functionality]
 
+[See Design Document Functionality](https://github.com/ygo-draft-cube/.github/wiki/Design-Document-Functionality)
 
 
 ## API Doc
