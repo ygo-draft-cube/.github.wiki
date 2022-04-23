@@ -1,14 +1,36 @@
 ## Goal
 
-Create an application where a group of players can do cube draft and sealed draft with each, make a deck out of the drafted cards, and export it to play on an online Simulator.
+Create an application where a group of players can do cube draft and sealed draft with each, make a deck out of the drafted cards, and export it to play on an online simulator.
 
 ## Functionality
 
+### All Users - No Login Required
 
+1. Users should be able to see the cubes publicly published on the site; search and filter cubes based on certain criteria; learn more information about a cube; and start a draft room for that cube.
+
+1. Users should be able to create a draft room; set a maximum number of players that can join that room; generate a Join Room Link that can be shared; kick players from the room; and start the draft at any time.
+
+1. Users should be able to join a draft room 
+
+1. Users in a live room should be able to leave the page or site, come back, and resume where they left off. If returning to the site, the site should have an indicator that the user is part of a live room
+
+### Registered Users
+
+1. Users should be able to create a cube and add any TCG/OCG card to the cube. This cube will initially be marked as incomplete until the user is ready to publish it, at which point it's available publicly for anyone to draft using it. Cube may be modified by the original owner at any time. (Registered Users)
+
+1. Users should be able to rate and comment on publicly published cubes. (Registered Users)
+
+1. Users should be able to fork a cube, copying the card contents of it to their new cube, but not the name/description/image/etc. A forked cube should have a public indicator pointing to the cube it was forked from. (Registered Users)
+
+### Patreon Users 
+
+1. Users should be able to privately publish a cube. Private cubes are only visible to the users and not available in any cube search/filter. Any page showing information about the cube should check that the user querying is the owner of the cube. Private cubes can be drafted but the room drafting the cube must be started by the owner. Once the owner creates the room, any users using the Join Room Link can draft from that Cube. (Patreon Users)
+
+1. Users should be able to see drafting statistics of a cube, such as most popularly drafted cards by round/picks, and most popular cards used in 
 
 
 ## API Doc
-**todo: deploy the open api docs to**
+**todo: deploy the open api docs to*
 
 [Link to deployed OpenAPI Doc]()
 
