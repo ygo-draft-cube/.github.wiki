@@ -1,3 +1,5 @@
+[Back to Design Document](https://github.com/ygo-draft-cube/.github/wiki/Design-Document)
+
 ## Card
 _depends on what is accessible from the YGO Pro API_
 
