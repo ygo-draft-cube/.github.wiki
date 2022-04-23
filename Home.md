@@ -1,1 +1,3 @@
-Welcome to the .github wiki!
+## Links
+
+[Design Document](https://github.com/ygo-draft-cube/.github/wiki/Design-Document)
