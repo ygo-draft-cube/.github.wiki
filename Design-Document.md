@@ -71,7 +71,7 @@ name: string
 description: string
 ```
 
-PUT /cubes/{id}
+PATCH /cubes/{id}
 * Updates a cube
 * Authorized
 Body
