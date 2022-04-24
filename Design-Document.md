@@ -2,11 +2,19 @@
 
 Create an application where a group of players can do cube draft and sealed draft with each, make a deck out of the drafted cards, and export it to play on an online simulator.
 
+## Draft Examples
+
+[Yu-Gi-Oh Cube Format - How to Play and How to Build (Outlaw Otaku)](https://www.youtube.com/watch?v=Wy9vDWfFhho)
+
+[Outlaw's YuGiOh Cube 2 (Singleton, Monster League)](https://pastebin.com/TYAfcHNN)
+
+[Yugioh Cube 2021! (Silver Storm Gaming)](https://www.youtube.com/watch?v=N6lTu8Mlqes)
+
+[Cubes! The Yugioh Drafting Format - How to build, play, and run a Cube! (The Shino Duelist)](https://www.youtube.com/watch?v=NB815dGKVjA)
+
 ## Functionality
 
-
 [See Design Document Functionality](https://github.com/ygo-draft-cube/.github/wiki/Design-Document-Functionality)
-
 
 ## API Doc
 **todo: deploy the open api docs to*
