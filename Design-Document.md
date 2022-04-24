@@ -6,11 +6,14 @@ Create an application where a group of players can do cube draft and sealed draf
 
 [Yu-Gi-Oh Cube Format - How to Play and How to Build (Outlaw Otaku)](https://www.youtube.com/watch?v=Wy9vDWfFhho)
 
-[Outlaw's YuGiOh Cube 2 (Singleton, Monster League)](https://pastebin.com/TYAfcHNN)
+[Outlaw's YuGiOh Cube 2](https://pastebin.com/TYAfcHNN)
 
 [Yugioh Cube 2021! (Silver Storm Gaming)](https://www.youtube.com/watch?v=N6lTu8Mlqes)
 
 [Cubes! The Yugioh Drafting Format - How to build, play, and run a Cube! (The Shino Duelist)](https://www.youtube.com/watch?v=NB815dGKVjA)
+
+[Yu-Gi-Oh Cube: The Best Format (Vintage Yugioh)](https://www.youtube.com/watch?v=0nPea6__Mzg)
+
 
 ## Functionality
 
