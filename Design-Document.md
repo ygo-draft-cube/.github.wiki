@@ -34,10 +34,6 @@ Link to deployed OpenAPI Doc
 ...
 
 
-## Implementation Decisions
-
-...
-
 ## Routes
 
 ### Currently used in Mocked FE API
