@@ -31,7 +31,7 @@ Link to deployed OpenAPI Doc
 
 ## Architectural Decision Records
 
-...
+* Images should be stored with a filename based on the object ID that the image goes with, with a consistent format. For example, card pictures should be stored in a card-pic bucket as CardId.jpg; user profile pictures should be stored in a user-profile-pic bucket as UserId.jpg; and cube cover images should be stored in a cube-cover-image bucket as CubeId.jpg.
 
 
 ## Routes
