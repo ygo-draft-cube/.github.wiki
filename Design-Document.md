@@ -22,7 +22,7 @@ Create an application where a group of players can do cube draft and sealed draf
 ## API Doc
 **todo: deploy the open api docs to*
 
-[Link to deployed OpenAPI Doc]()
+Link to deployed OpenAPI Doc
 
 ## Data Objects
 
