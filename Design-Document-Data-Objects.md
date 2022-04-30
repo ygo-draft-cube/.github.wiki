@@ -24,18 +24,6 @@ _Depends on what is accessible from the YGO Pro API_
     "ban_ocg": String,
     "ban_goat": String
   },
-  "card_images": {
-    "id": Int,
-    "image_url": String,
-    "image_url_small": String
-  }[],
-  "card_prices": {
-    "cardmarket_price": Int,
-    "tcgplayer_price": String,
-    "ebay_price": String,
-    "amazon_price": String,
-    "coolstuffinc_price": String
-  }[]
 }
 ```
 
@@ -56,43 +44,13 @@ _Depends on what is accessible from the YGO Pro API_
       "set_rarity_code": "(MSR)",
       "set_price": "8.11"
     },
-    {
-      "set_name": "Battle Pack 2: War of the Giants",
-      "set_code": "BP02-EN129",
-      "set_rarity": "Rare",
-      "set_rarity_code": "(R)",
-      "set_price": "5.97"
-    },
-    ....
-    {
-      "set_name": "Yugi's Legendary Decks",
-      "set_code": "YGLD-ENB26",
-      "set_rarity": "Common",
-      "set_rarity_code": "(C)",
-      "set_price": "0"
-    }
+    ...
   ],
   "banlist_info": {
     "ban_tcg": "Banned",
     "ban_ocg": "Banned",
     "ban_goat": "Limited"
-  },
-  "card_images": [
-    {
-      "id": 55144522,
-      "image_url": "https://storage.googleapis.com/ygoprodeck.com/pics/55144522.jpg",
-      "image_url_small": "https://storage.googleapis.com/ygoprodeck.com/pics_small/55144522.jpg"
-    }
-  ],
-  "card_prices": [
-    {
-      "cardmarket_price": "0.33",
-      "tcgplayer_price": "3.14",
-      "ebay_price": "1.99",
-      "amazon_price": "13.78",
-      "coolstuffinc_price": "3.99"
-    }
-  ]
+  }
 }
 ```
 
@@ -105,28 +63,62 @@ _Depends on what is accessible from the YGO Pro API_
   "tags": String[],
   "name": String,
   "description": String,
-  "image": String,
-  "numberOfPlayers": String,
-  "cardIds": Int[]
+  "cards": {id: Int, name: String, rarity: String}[],
+  "numberOfRounds": Int,
+  "packPerRound": Int,
+  "cardPerPack": Int,
+  "idealNumberOfPlayers": Int,
+  "maxNumberOfPlayers": Int,
+  "createdOn": DateTime,
+  "lastUpdatedOn": DateTime,
+  "author": {
+    "id": Int,
+    "name": String
+  },
+  "rarityBreakdown": {
+    "common": Int,
+    "rare": Int,
+    "superRare": Int,
+    "ultraRare": Int,
+    "ultimateRare": Int
+  }
 }
 ```
 
 ### Example
 ```
 {
-  "id": "1",
-  "tags": [
+  "id":1,
+  "tags":[
     "Duel Night"
   ],
-  "name": "PILOT - Legend Of Blue Eyes White Dragon | Duel Night #1",
-  "description": "Lomo adaptogen tote bag irony. Authentic taxidermy squid raclette lo-fi. Meggings butcher stumptown copper mug typewriter hexagon poutine brooklyn gastropub chambray street art.",
-  "image": "assets/dark-magician.jpg",
-  "numberOfPlayers": "4",
-  "cardIds": [
-    34853266,
-    34853266,
-    ....
-    53582587
-  ]
+  "name":"PILOT - Legend Of Blue Eyes White Dragon | Duel Night #1",
+  "description":"Lomo adaptogen tote bag irony. Authentic taxidermy squid raclette lo-fi. Meggings butcher stumptown copper mug typewriter hexagon poutine brooklyn gastropub chambray street art.",
+  "cards":[
+    {
+      "id":85639257,
+      "name":"Aqua Madoor",
+      "rarity":"COMMON"
+    },
+    "..."
+  ],
+  "numberOfRounds":1,
+  "packPerRound":5,
+  "cardPerPack":15,
+  "idealNumberOfPlayers":4,
+  "maxNumberOfPlayers":5,
+  "createdOn":"2022-04-28T02:41:55.255Z",
+  "lastUpdatedOn":"2022-04-28T02:41:55.255Z",
+  "author":{
+    "id":1,
+    "name":"Author's Name"
+  },
+  "rarityBreakdown":{
+    "common":14,
+    "rare":1,
+    "superRare":0,
+    "ultraRare":1,
+    "ultimateRare":0
+  }
 }
 ```
