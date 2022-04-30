@@ -64,10 +64,10 @@ GET /cubes?search=Goat&_limit=10&_page=3
 GET /popularCubes
 * Returns 2-6 of the most drafted cubes in the last 30(?) days
 
-### Planned
-
 GET /cubes/{cubeId}
 * Returns cube information
+
+### Planned
 
 POST /cubes
 * Creates a new cube
